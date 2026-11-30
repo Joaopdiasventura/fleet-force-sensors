@@ -14,7 +14,8 @@
 #include <sys/time.h>
 #include <math.h>
 
-const char vehicleId[] = "FLEET_FORCE_01";
+const char vehicleId[] = "FLEET_FORCE_VEHICLE_01";
+const char sessionId[] = "FLEET_FORCE_SESSION_01";
 
 const char wifiSsid[] = "Wokwi-GUEST";
 const char wifiPassword[] = "";
@@ -392,6 +393,10 @@ String buildTelemetryPayload()
 
     payload += "\"vehicle_id\":\"";
     payload += vehicleId;
+    payload += "\",";
+
+    payload += "\"session_id\":\"";
+    payload += sessionId;
     payload += "\",";
 
     payload += "\"timestamp_ms\":";
